@@ -1,0 +1,205 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color:#0f172a;
+   display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#Claculator_Income{
+    background-color:#1e293b;
+    width: 450px;
+    height: 720px;
+    border-radius: 12px;
+    border: solid 2px #334155;
+    margin-top: 70px;
+    padding-left: 10px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+#Title{
+    height:85px;
+    text-align: center;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #1e293b, #0f172a);
+    box-shadow: #0f172a;
+    margin-right: 6px;
+    color: #facc15;
+
+}
+
+#Title h4{
+    color:#e2e8f0;
+}
+
+#First{
+    display: flex;
+    flex-direction: row;
+    color:#cbd5e1;
+    font-weight: bold;
+}
+
+#Income{
+    height: fit-content;
+    width: 50%;
+}
+#Ads{
+     height: fit-content;
+    width: 50%;
+
+}
+
+input{
+  
+  height: 25px;
+  width: 180px;
+  border: 2px solid #cbd5f5;
+  border-radius: 11px;
+  padding: 5px 10px; /* عشان الكتابة متبقاش لازقة */
+  outline: none;
+  transition: 0.3s;
+  background-color: #f1f5f9;
+  color: #0f172a;
+
+}
+/* لما تضغط على الانبوت */
+input:focus {
+  border-color: #4CAF50;
+  box-shadow: 0 0 5px rgba(76, 175, 80, 0.5);
+}
+
+/* لما تحط الماوس */
+input:hover {
+  border-color: #888;
+}
+#Salery{
+      color:#cbd5e1;
+}
+#Salery input{
+    width:400px;
+    height: 27px;
+    border-radius: 13px;
+}
+
+
+
+#Second{
+    display: flex;
+    flex-direction: row;
+    color:#cbd5e1;
+    font-weight: bold;
+}
+
+#Electracity{
+    height: fit-content;
+    width: 50%;
+}
+#Water{
+     height: fit-content;
+    width: 50%;
+
+}
+
+
+#BTN{
+    display: flex;
+    flex-direction: column;
+}
+
+
+#BTN button{
+    width: 90%;
+    margin: 8px;
+    height: 40px;
+    border-radius: 10px;
+    border: solid 2px black;
+    margin-right: 6px;
+}
+
+#p{
+      font-weight: bold;
+      color: #cbd5e1;
+}
+
+#Third{
+    display: flex;
+    flex-direction: row;
+    font-weight: bold;
+}
+
+#Result{
+    height: fit-content;
+    width: 50%;
+    color:#cbd5e1;
+}
+#Noun{
+     height: fit-content;
+    width: 50%;
+}
+#Green{
+    display: flex;
+  justify-content: center; /* في النص أفقي */
+  align-items: center;     /* في النص رأسي */
+  height: 80px;
+  border: 1px solid #000;
+  background-color:#16a34a;
+  border-radius: 10px;
+  margin-right: 5px;
+  color: #ffffff;
+}
+#Red{
+    margin-top: 4px;
+  display: flex;
+  justify-content: center; /* في النص أفقي */
+  align-items: center;     /* في النص رأسي */
+  height: 80px;
+  border: 1px solid #000;
+  background-color: #dc2626;
+  border-radius: 10px;
+  margin-right: 5px;
+}
+
+
+
+
+#btn1{
+    background-color: #22c55e; /* لون الزرار */
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px; /* حواف دائرية */
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+/* عند المرور بالماوس */
+#btn1:hover{
+ background-color: #16a34a;
+  transform: scale(1.05); /* يكبر شوية */
+}
+/* عند الضغط */
+#btn1:active{
+    transform: scale(0.95); /* يصغر شوية */
+}
+
+
+
+#btn2{
+    background-color: #ef4444; /* لون الزرار */
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px; /* حواف دائرية */
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+/* عند المرور بالماوس */
+#btn2:hover{
+ background-color: #dc2626;
+  transform: scale(1.05); /* يكبر شوية */
+}
+/* عند الضغط */
+#btn2:active{
+    transform: scale(0.95); /* يصغر شوية */
+}

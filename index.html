@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="A.Css">
+</head>
+<body>
+
+<div id="Container">
+      <div id="Claculator_Income">
+         <div id="Title">
+           <h1>Company profit calculator</h1>
+           <h4>Calculate your Net profit br entering revenue</h4>
+         </div>
+
+            <div id="First">                
+              <div id="Income">
+               <p>Income(Revenue)</p>
+               <input type="text" placeholder="$0" id="income">
+              </div>
+
+              <div id="Ads">
+               <p>Ads(Marketing)</p>
+               <input type="text" placeholder="$0" id="ads">
+              </div>
+            </div>
+
+                 <div id="Salery">
+                   <p>Employer Salery</p>
+                   <input type="text" placeholder="$0" id="salery">
+                 </div>
+
+                    <div id="Second">                
+                      <div id="Electracity">
+                         <p>Electracity(Revenue)</p>
+                         <input type="text" placeholder="$0" id="eletctraciy">
+                      </div>
+
+                      <div id="Water">
+                         <p>Water</p>
+                         <input type="text" placeholder="$0" id="water">
+                      </div>
+                    </div>
+
+                    <div id="BTN">
+                     <button onclick="Calculate()" id="btn1">Calculate Profit</button>
+                     <button onclick="Clear()" id="btn2">Clear All</button>
+                    </div>
+
+
+
+ <p id="p">RESULT</p>
+                    <div id="Third">                
+                      <div id="Result">
+                         
+                        <h4>NET PROFIT</h4>
+                        <h4 id="Plu">$0</h4>
+                        
+                      </div>
+
+                      <div id="Noun">
+                         <div id="Green">
+                          <h4 id="Plus">$0</h4>
+                         </div>
+                         <div id="Red">
+                            <h4 id="Negative">$0</h4>
+                         </div>
+                      </div>
+                    </div>
+
+
+
+      </div>
+
+</div>
+
+<script src="Script.js"></script>
+</body>
+</html>
